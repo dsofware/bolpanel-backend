@@ -1,0 +1,17 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /bolpanel
+spring:
+  datasource:
+    url: "jdbc:mysql://localhost:3306/bolpanel"
+    username: "admin"
+    password: "datpt@123"
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
