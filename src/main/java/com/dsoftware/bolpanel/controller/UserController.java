@@ -12,15 +12,12 @@ import org.springframework.web.bind.annotation.*;
 @RestController
 @RequestMapping("users")
 public class UserController {
-    private static final Logger log = LoggerFactory.getLogger(UserController.class);
     @Autowired
     private UserService userService;
 
     @PostMapping()
     ApiResponse<User> createUser(@RequestBody UserCreationRequest request) {
         ApiResponse<User> apiResponse = new ApiResponse<>();
-
-        log.info(request.toString());
 
         apiResponse.setData(userService.createUser(request));
 
